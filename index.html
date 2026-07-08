@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Даниил Фесенко — Senior DevOps / Platform / MLOps Engineer</title>
+<meta name="description" content="Senior DevOps / Platform / MLOps инженер, 6 лет. Kubernetes, GitOps, IaC, observability, security; специализация — production-хостинг ML/LLM-инференса (vLLM, Triton). SLA до 99.97%.">
+<style>
+:root{--fg:#16181d;--bg:#fff;--muted:#5c6370;--accent:#6d3bd4;--card:#f5f3fa;--line:#e7e3f0}
+@media(prefers-color-scheme:dark){:root{--fg:#e9e9ee;--bg:#131318;--muted:#9aa0ab;--accent:#b48cf0;--card:#1d1c24;--line:#2a2833}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:760px;padding:44px 22px 72px;font:17px/1.6 -apple-system,"Segoe UI",Roboto,sans-serif;color:var(--fg);background:var(--bg)}
+h1{font-size:2em;line-height:1.15;margin:0 0 .1em}
+.role{color:var(--accent);font-weight:600;font-size:1.15em;margin:.2em 0 .6em}
+.lead{color:var(--muted);font-size:1.05em}
+h2{font-size:1.15em;margin:2.2em 0 .7em;letter-spacing:.02em}
+a{color:var(--accent)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.95em;color:var(--muted);margin:.4em 0 1em}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tag{background:var(--card);border:1px solid var(--line);border-radius:7px;padding:3px 10px;font-size:.86em}
+.work{border-left:3px solid var(--accent);background:var(--card);padding:14px 18px;border-radius:0 9px 9px 0;margin:12px 0}
+.work h3{margin:0 0 .3em;font-size:1.05em}
+.work p{margin:.3em 0;color:var(--muted);font-size:.96em}
+.cta{margin-top:2.4em;padding-top:1.2em;border-top:1px solid var(--line)}
+.cta a{font-weight:600;margin-right:20px;white-space:nowrap}
+.k{color:var(--fg);font-weight:600}
+</style>
+</head>
+<body>
+
+<h1>Даниил Фесенко</h1>
+<div class="role">Senior DevOps / Platform / MLOps Engineer</div>
+<p class="lead">6 лет строю и держу production-инфраструктуру на Kubernetes.
+Специализация — хостинг и оптимизация ML/LLM-инференса. Довожу сервисы до
+SLA 99.97% и p95-latency в десятки мс.</p>
+<div class="meta">
+  <span>📍 Москва · удалёнка</span>
+  <span>✅ Открыт к предложениям</span>
+  <span>💬 <a href="https://t.me/wallbon">@wallbon</a></span>
+  <span>🐙 <a href="https://github.com/Momika808">github.com/Momika808</a></span>
+</div>
+
+<h2>ЧТО ДЕЛАЮ</h2>
+<p>Платформы на Kubernetes «под ключ»: GitOps, IaC, observability,
+безопасность, DR. Пишу платформенный тулинг на Go (internal CLI, Golden Path,
+self-service onboarding для разработчиков). Отдельно — production ML/LLM-serving:
+vLLM/Triton, GPU-autoscaling, реестр моделей, quality-gates, canary. Строю
+данные для сервинга через Dagster (ETL/CDC) → S3/ClickHouse.</p>
+
+<h2>СТЕК</h2>
+<div class="tags">
+<span class="tag">Kubernetes (Talos, EKS)</span><span class="tag">Cilium</span>
+<span class="tag">Terraform</span><span class="tag">Ansible</span>
+<span class="tag">GitOps · FluxCD/ArgoCD</span><span class="tag">GitLab CI</span>
+<span class="tag">Vault</span><span class="tag">Kyverno</span><span class="tag">Tetragon</span>
+<span class="tag">Prometheus · Grafana · Loki</span>
+<span class="tag">vLLM · Triton · TensorRT</span><span class="tag">MLflow</span>
+<span class="tag">Dagster</span><span class="tag">PostgreSQL · ClickHouse</span>
+<span class="tag">Go</span><span class="tag">Python</span><span class="tag">Linux</span>
+</div>
+
+<h2>ИЗБРАННЫЕ РАБОТЫ</h2>
+
+<div class="work">
+<h3>Production ML-inference платформа (ФармаСофт)</h3>
+<p>Inference-платформа на Kubernetes (Talos): Triton/vLLM, GPU-autoscaling,
+GitOps (Flux), Vault, observability, DR. Latency p95 85 мс, throughput ×3,
+cost/request −40%, SLA 99.95%.</p>
+</div>
+
+<div class="work">
+<h3>Self-hosted Kubernetes-платформа с LLM-инференсом</h3>
+<p>Собственный production-grade кластер: Talos + Cilium + Flux + Vault,
+GPU-контур с vLLM, RAG на Qdrant, policy-as-code (Kyverno), CI-валидация
+политик. Платформенный CLI на Go для GitOps-onboarding сервисов.</p>
+</div>
+
+<div class="work">
+<h3>Security-аудит open-source платформы (Solana / Superteam Earn)</h3>
+<p>Провёл аудит кодовой базы (180+ API-роутов): нашёл 2 high-severity бага в
+платёжной логике (payment replay, race condition), оформил ответственное
+раскрытие и контрибьютил фикс —
+<a href="https://github.com/SuperteamDAO/earn/pull/1434">PR #1434</a>.</p>
+</div>
+
+<div class="work">
+<h3>wbfbs — open-source инструмент автоматизации (Python)</h3>
+<p>CLI-инструмент для API Wildberries: сборка поставок, короба, этикетки,
+QR. API-first, self-hosted, троттлинг и ретраи под реальные лимиты.
+<a href="https://github.com/Momika808/wbfbs">github.com/Momika808/wbfbs</a>.</p>
+</div>
+
+<div class="cta">
+<a href="https://t.me/wallbon">Telegram @wallbon</a>
+<a href="mailto:daniil.fesenko@gmail.com">daniil.fesenko@gmail.com</a>
+<a href="https://github.com/Momika808">GitHub</a>
+</div>
+
+</body>
+</html>
